@@ -18,9 +18,9 @@ Welcome to the official repository hub for **Academy City R&D**. This organizati
 
 | Project Name | Domain / Tech Stack | Status |
 | :--- | :--- | :--- |
-| **VeriFakta Engine** | `LLM` `RAG` `FastAPI` `Next.js` | 🔬 Active Research |
-| **SIPELITA / SIPHAN** | `Laravel` `Next.js` `TypeScript` | 🚀 Deployed / Production |
-| **Misaka Bot System** | `TypeScript` `Lavalink` `Discord.js` | ⚡ Maintained |
+| **Project Alpha** | `AI / RAG Pipeline` | ⏳ Coming Soon |
+| **Project Beta** | `Full-Stack Web Platform` | ⏳ Coming Soon |
+| **Project Gamma** | `Automation & Toolings` | ⏳ Coming Soon |
 
 ---
 
